@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Apps — Portfolio & Support</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #0071e3;
+      --accent-hover: #0077ed;
+      --border: #e5e5ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #98989d;
+        --accent: #0a84ff;
+        --accent-hover: #409cff;
+        --border: #2c2c2e;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 3rem; }
+    header h1 { font-size: 2.5rem; font-weight: 700; letter-spacing: -0.02em; }
+    header p { color: var(--muted); font-size: 1.1rem; margin-top: 0.5rem; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .app-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+    .app-icon {
+      width: 64px; height: 64px; border-radius: 15px;
+      background: var(--accent); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 1.4rem; flex-shrink: 0;
+      object-fit: cover;
+    }
+    .app-title { font-size: 1.25rem; font-weight: 600; }
+    .badge {
+      display: inline-block; font-size: 0.75rem; font-weight: 600;
+      color: var(--muted); background: var(--bg);
+      padding: 2px 8px; border-radius: 6px; margin-top: 4px;
+    }
+    .app-desc { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.5rem; }
+    .btn {
+      display: inline-block; text-align: center;
+      background: var(--accent); color: #fff;
+      text-decoration: none; font-weight: 600; font-size: 0.95rem;
+      padding: 0.65rem 1.2rem; border-radius: 999px;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: var(--accent-hover); }
+
+    footer {
+      margin-top: 4rem; padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      text-align: center; color: var(--muted); font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; margin: 0 0.75rem; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Developer Portfolio</h1>
+      <p>Clean, focused apps built for iOS and macOS.</p>
+    </header>
+
+    <main class="grid">
+      <!-- App 1 -->
+      <article class="card">
+        <div>
+            <div class="app-header">
+              <img src="BattIcon.png" class="app-icon" alt="Ames Battery & System Monitor Icon">
+              <div>
+                <h2 class="app-title">Ames Battery &amp; System Monitor</h2>
+                <span class="badge">macOS</span>
+              </div>
+            </div>
+
+          <p class="app-desc">
+            Track real-time battery health, CPU load, memory pressure, and SSD status right from your Mac.
+          </p>
+        </div>
+        <a href="https://apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
+      </article>
+
+      <!-- App 2 -->
+      <article class="card">
+        <div>
+          <div class="app-header">
+            <div class="app-icon" style="background:#34c759;">EP</div>
+            <div>
+              <h2 class="app-title">Excel Pocket</h2>
+              <span class="badge">iOS</span>
+            </div>
+          </div>
+          <p class="app-desc">
+            Quick spreadsheet reference, formulas, and productivity tools designed for fast mobile access.
+          </p>
+        </div>
+        <a href="https://apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
+      </article>
+
+      <!-- App 3 -->
+      <article class="card">
+        <div>
+          <div class="app-header">
+            <div class="app-icon" style="background:#ff3b30;">MT</div>
+            <div>
+              <h2 class="app-title">Macro Trackr</h2>
+              <span class="badge">iOS</span>
+            </div>
+          </div>
+          <p class="app-desc">
+            Simple daily nutrition and macro progress tracking with visual goals and clean insights.
+          </p>
+        </div>
+        <a href="https://apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
+      </article>
+    </main>
+
+    <footer id="support">
+      <p>Need help or have feedback about an app?</p>
+      <p style="margin-top: 0.5rem;">
+        <a href="mailto:support@yourdomain.com">Contact Support</a>
+        <a href="#privacy">Privacy Policy</a>
+      </p>
+      <p style="margin-top: 1rem; font-size: 0.8rem;">&copy; 2026 Your Name or Studio. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
+
