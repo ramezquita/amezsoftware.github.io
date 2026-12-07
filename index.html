@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Apps — Portfolio & Support</title>
+  <title>Amezsoftware — Apps Portfolio & Support</title>
   <style>
     :root {
       --bg: #f5f5f7;
@@ -33,14 +33,23 @@
       line-height: 1.5;
       padding: 2rem 1rem;
     }
-    .container { max-width: 900px; margin: 0 auto; }
+    .container { max-width: 960px; margin: 0 auto; }
     header { text-align: center; margin-bottom: 3rem; }
     header h1 { font-size: 2.5rem; font-weight: 700; letter-spacing: -0.02em; }
     header p { color: var(--muted); font-size: 1.1rem; margin-top: 0.5rem; }
 
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin: 2.5rem 0 1.25rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
       gap: 1.5rem;
     }
     .card {
@@ -59,14 +68,14 @@
       width: 64px; height: 64px; border-radius: 15px;
       background: var(--accent); color: #fff;
       display: flex; align-items: center; justify-content: center;
-      font-weight: 700; font-size: 1.4rem; flex-shrink: 0;
+      font-weight: 700; font-size: 1.35rem; flex-shrink: 0;
       object-fit: cover;
     }
-    .app-title { font-size: 1.25rem; font-weight: 600; }
+    .app-title { font-size: 1.2rem; font-weight: 600; line-height: 1.25; }
     .badge {
       display: inline-block; font-size: 0.75rem; font-weight: 600;
       color: var(--muted); background: var(--bg);
-      padding: 2px 8px; border-radius: 6px; margin-top: 4px;
+      padding: 2px 8px; border-radius: 6px; margin-top: 5px;
     }
     .app-desc { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.5rem; }
     .btn {
@@ -90,82 +99,171 @@
 <body>
   <div class="container">
     <header>
-      <h1>Developer Portfolio</h1>
+      <h1>Amezsoftware</h1>
       <p>Clean, focused apps built for iOS and macOS.</p>
     </header>
 
+    <!-- iOS Apps Section -->
+    <h2 class="section-title">iOS Apps</h2>
     <main class="grid">
-            <!-- Case Law Studies Lite -->
+      <!-- PasswordXP -->
       <article class="card">
         <div>
           <div class="app-header">
-            <img src="BattIcon.png" class="app-icon" alt="Case Law Studies Lite Icon">
+            <div class="app-icon" style="background: #1c1c1e; border: 1px solid #3a3a3c;">PX</div>
             <div>
-              <h2 class="app-title">Case Law Studies Lite</h2>
+              <h3 class="app-title">PasswordXP</h3>
               <span class="badge">iOS &amp; iPadOS</span>
             </div>
           </div>
           <p class="app-desc">
-            Essential legal precedents and case law study guide built for law students and law enforcement.
+            Secure, offline-first password vault protected by a custom master password, Face ID, and Touch ID.
           </p>
         </div>
-        <a href="https://amazon.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
       </article>
 
-           <!-- App 2 -->
+      <!-- Amez Macro Trackr -->
       <article class="card">
         <div>
           <div class="app-header">
-            <img src="BattIcon.png" class="app-icon" alt="Excel Pocket Icon">
+            <div class="app-icon" style="background: #ff3b30;">MT</div>
             <div>
-              <h2 class="app-title">Excel Pocket</h2>
+              <h3 class="app-title">Amez Macro Trackr</h3>
               <span class="badge">iOS</span>
             </div>
           </div>
           <p class="app-desc">
-            Quick spreadsheet reference, formulas, and productivity tools designed for fast mobile access.
+            Simple daily nutrition, calorie, and macronutrient tracking with visual goals and clean progress insights.
           </p>
         </div>
-        <a href="https://apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
       </article>
 
-
-      <!-- App 3 -->
+      <!-- Excel Pocket -->
       <article class="card">
         <div>
           <div class="app-header">
-            <div class="app-icon" style="background:#ff3b30;">MT</div>
+            <div class="app-icon" style="background: #34c759;">EP</div>
             <div>
-              <h2 class="app-title">Macro Trackr</h2>
+              <h3 class="app-title">Excel Pocket</h3>
               <span class="badge">iOS</span>
             </div>
           </div>
           <p class="app-desc">
-            Simple daily nutrition and macro progress tracking with visual goals and clean insights.
+            Quick spreadsheet reference, formulas, shortcuts, and productivity tools designed for fast mobile access.
           </p>
         </div>
-        <a href="https://apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
+      </article>
+
+      <!-- Case Law Studies -->
+      <article class="card">
+        <div>
+          <div class="app-header">
+            <div class="app-icon" style="background: #5856d6;">CL</div>
+            <div>
+              <h3 class="app-title">Case Law Studies</h3>
+              <span class="badge">iOS &amp; iPadOS</span>
+            </div>
+          </div>
+          <p class="app-desc">
+            Essential constitutional precedents and criminal procedure study guide built for law students and law enforcement.
+          </p>
+        </div>
+        <a href="https://apps.apple.com/us/app/case-law-studies-lite/id6448202575" class="btn" target="_blank" rel="noopener">View on App Store</a>
+      </article>
+
+      <!-- Calisthenic Go -->
+      <article class="card">
+        <div>
+          <div class="app-header">
+            <div class="app-icon" style="background: #ff9500;">CG</div>
+            <div>
+              <h3 class="app-title">Calisthenic Go</h3>
+              <span class="badge">iOS</span>
+            </div>
+          </div>
+          <p class="app-desc">
+            Bodyweight training routines, skill progressions, and workout tracking anywhere—no gym equipment required.
+          </p>
+        </div>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
+      </article>
+
+      <!-- Freeze Fit -->
+      <article class="card">
+        <div>
+          <div class="app-header">
+            <div class="app-icon" style="background: #32ade6;">FF</div>
+            <div>
+              <h3 class="app-title">Freeze Fit</h3>
+              <span class="badge">iOS</span>
+            </div>
+          </div>
+          <p class="app-desc">
+            Cold exposure, ice bath timer, and recovery tracking to help build consistency and resilience.
+          </p>
+        </div>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
+      </article>
+
+      <!-- Your Police Write -->
+      <article class="card">
+        <div>
+          <div class="app-header">
+            <div class="app-icon" style="background: #0071e3;">PW</div>
+            <div>
+              <h3 class="app-title">Your Police Write</h3>
+              <span class="badge">iOS</span>
+            </div>
+          </div>
+          <p class="app-desc">
+            Mobile companion for law enforcement report writing tips, quick guides, and free report writing lessons.
+          </p>
+        </div>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
       </article>
     </main>
 
-
-    <!-- App 4 -->
+    <!-- macOS Apps Section -->
+    <h2 class="section-title">macOS Apps</h2>
+    <section class="grid">
+      <!-- Ames Battery & System Monitor -->
       <article class="card">
         <div>
           <div class="app-header">
-            <div class="app-icon" style="background:#ff3b30;">MT</div>
+            <img src="BattIcon.png" class="app-icon" alt="Ames Battery & System Monitor Icon" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="app-icon" style="background: #30d158; display: none;">BM</div>
             <div>
-              <h2 class="app-title">Macro Trackr</h2>
-              <span class="badge">iOS</span>
+              <h3 class="app-title">Ames Battery &amp; System Monitor</h3>
+              <span class="badge">macOS</span>
             </div>
           </div>
           <p class="app-desc">
-            Simple daily nutrition and macro progress tracking with visual goals and clean insights.
+            Lightweight menu bar utility for real-time Mac battery health, CPU, memory, and thermal monitoring.
           </p>
         </div>
-        <a href="https://apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on Mac App Store</a>
       </article>
-    </main>
+
+      <!-- Element Desk -->
+      <article class="card">
+        <div>
+          <div class="app-header">
+            <div class="app-icon" style="background: #af52de;">ED</div>
+            <div>
+              <h3 class="app-title">Element Desk</h3>
+              <span class="badge">macOS</span>
+            </div>
+          </div>
+          <p class="app-desc">
+            Streamlined desktop workspace and utility designed to keep your Mac organized and productive.
+          </p>
+        </div>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on Mac App Store</a>
+      </article>
+    </section>
 
     <footer id="support">
       <p>Need help or have feedback about an app?</p>
@@ -173,9 +271,5 @@
         <a href="mailto:support@yourdomain.com">Contact Support</a>
         <a href="#privacy">Privacy Policy</a>
       </p>
-      <p style="margin-top: 1rem; font-size: 0.8rem;">&copy; 2026 Your Name or Studio. All rights reserved.</p>
-    </footer>
-  </div>
-</body>
-</html>
+      <p style="margin-top: 1rem; font-size: 0.8rem;">&copy; 2026 Amezsoftware. All rights reserved.</p>
 
