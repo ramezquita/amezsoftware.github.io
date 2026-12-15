@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Amezsoftware — Apps Portfolio &amp; Support</title>
+  <title>Amezsoftware — Apps Portfolio & Support</title>
   <style>
     :root {
       --bg: #f5f5f7;
@@ -37,27 +37,6 @@
     header { text-align: center; margin-bottom: 3rem; }
     header h1 { font-size: 2.5rem; font-weight: 700; letter-spacing: -0.02em; }
     header p { color: var(--muted); font-size: 1.1rem; margin-top: 0.5rem; }
-
-    .header-links {
-      margin-top: 1.25rem;
-      display: flex;
-      justify-content: center;
-      gap: 0.75rem;
-    }
-    .btn-youtube {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: #ffffff; 
-      color: #ff0000;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.9rem;
-      padding: 0.55rem 1.1rem;
-      border-radius: 999px;
-      transition: opacity 0.2s;
-    }
-    .btn-youtube:hover { opacity: 0.85; }
 
     .section-title {
       font-size: 1.5rem;
@@ -107,11 +86,6 @@
       transition: background 0.2s;
     }
     .btn:hover { background: var(--accent-hover); }
-    .btn-disabled {
-      background: var(--border);
-      color: var(--muted);
-      pointer-events: none;
-    }
 
     footer {
       margin-top: 4rem; padding-top: 2rem;
@@ -127,27 +101,18 @@
     <header>
       <h1>Amezsoftware</h1>
       <p>Clean, focused apps built for iOS and macOS.</p>
-      <div class="header-links">
-        <a href="https://www.youtube.com/channel/UCqXf5IQBBTMhinctInZBVUw" class="btn-youtube" target="_blank" rel="noopener">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-          </svg>
-          YouTube Channel
-        </a>
-      </div>
     </header>
 
     <!-- iOS Apps Section -->
     <h2 class="section-title">iOS Apps</h2>
     <main class="grid">
-      
       <!-- PasswordXP -->
       <article class="card">
         <div>
           <div class="app-header">
-            <img src="PassXP.png" class="app-icon" alt="PasswordXP Lite Icon">
+            <div class="app-icon" style="background: #1c1c1e; border: 1px solid #3a3a3c;">PX</div>
             <div>
-              <h3 class="app-title">PasswordXP Lite</h3>
+              <h3 class="app-title">PasswordXP</h3>
               <span class="badge">iOS &amp; iPadOS</span>
             </div>
           </div>
@@ -155,50 +120,50 @@
             Secure, offline-first password vault protected by a custom master password, Face ID, and Touch ID.
           </p>
         </div>
-        <a href="https://apps.apple.com/us/app/passwordxp-lite/id1624140804" class="btn" target="_blank" rel="noopener">View on App Store</a>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
       </article>
 
-      <!-- Ames Macro Trackr -->
+      <!-- Amez Macro Trackr -->
       <article class="card">
         <div>
           <div class="app-header">
-            <img src="Macro-Icon.png" class="app-icon" alt="Ames Macro Trackr Icon">
+            <div class="app-icon" style="background: #ff3b30;">MT</div>
             <div>
-              <h3 class="app-title">Ames Macro Trackr</h3>
-              <span class="badge">iOS &amp; iPadOS</span>
+              <h3 class="app-title">Amez Macro Trackr</h3>
+              <span class="badge">iOS</span>
             </div>
           </div>
           <p class="app-desc">
             Simple daily nutrition, calorie, and macronutrient tracking with visual goals and clean progress insights.
           </p>
         </div>
-        <a href="https://apps.apple.com/us/app/ames-macro-trackr/id6842269651" class="btn" target="_blank" rel="noopener">View on App Store</a>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
       </article>
 
       <!-- Excel Pocket -->
       <article class="card">
         <div>
           <div class="app-header">
-            <img src="ExcelIcon.png" class="app-icon" alt="Excel Pocket Icon">
+            <div class="app-icon" style="background: #34c759;">EP</div>
             <div>
               <h3 class="app-title">Excel Pocket</h3>
-              <span class="badge">iOS &amp; iPadOS</span>
+              <span class="badge">iOS</span>
             </div>
           </div>
           <p class="app-desc">
             Quick spreadsheet reference, formulas, shortcuts, and productivity tools designed for fast mobile access.
           </p>
         </div>
-        <span class="btn btn-disabled">Coming Soon</span>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
       </article>
 
       <!-- Case Law Studies -->
       <article class="card">
         <div>
           <div class="app-header">
-            <img src="case-icon.png" class="app-icon" alt="Case Law Studies Lite Icon">
+            <div class="app-icon" style="background: #5856d6;">CL</div>
             <div>
-              <h3 class="app-title">Case Law Studies Lite</h3>
+              <h3 class="app-title">Case Law Studies</h3>
               <span class="badge">iOS &amp; iPadOS</span>
             </div>
           </div>
@@ -213,56 +178,55 @@
       <article class="card">
         <div>
           <div class="app-header">
-            <img src="cali-icon.png" class="app-icon" alt="Calisthenic Go Lite Icon">
+            <div class="app-icon" style="background: #ff9500;">CG</div>
             <div>
-              <h3 class="app-title">Calisthenic Go Lite</h3>
-              <span class="badge">iOS &amp; iPadOS</span>
+              <h3 class="app-title">Calisthenic Go</h3>
+              <span class="badge">iOS</span>
             </div>
           </div>
           <p class="app-desc">
             Bodyweight training routines, skill progressions, and workout tracking anywhere—no gym equipment required.
           </p>
         </div>
-        <a href="https://apps.apple.com/us/app/calisthenics-go-lite/id6737744883" class="btn" target="_blank" rel="noopener">View on App Store</a>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
       </article>
 
       <!-- Freeze Fit -->
       <article class="card">
         <div>
           <div class="app-header">
-            <img src="freezer-icon.png" class="app-icon" alt="Freeze Fit Icon">
+            <div class="app-icon" style="background: #32ade6;">FF</div>
             <div>
               <h3 class="app-title">Freeze Fit</h3>
-              <span class="badge">iOS &amp; iPadOS</span>
+              <span class="badge">iOS</span>
             </div>
           </div>
           <p class="app-desc">
             Cold exposure, ice bath timer, and recovery tracking to help build consistency and resilience.
           </p>
         </div>
-        <a href="https://apps.apple.com/us/app/freezefit/id6742469981" class="btn" target="_blank" rel="noopener">View on App Store</a>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
       </article>
 
       <!-- Your Police Write -->
       <article class="card">
         <div>
           <div class="app-header">
-            <img src="YPW-icon.png" class="app-icon" alt="Your Police Write Icon">
+            <div class="app-icon" style="background: #0071e3;">PW</div>
             <div>
               <h3 class="app-title">Your Police Write</h3>
-              <span class="badge">iOS &amp; iPadOS</span>
+              <span class="badge">iOS</span>
             </div>
           </div>
           <p class="app-desc">
             Mobile companion for law enforcement report writing tips, quick guides, and free report writing lessons.
           </p>
         </div>
-        <a href="https://apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
+        <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on App Store</a>
       </article>
+    </main>
 
-
-      
-     <!-- macOS Apps Section -->
+    <!-- macOS Apps Section -->
     <h2 class="section-title">macOS Apps</h2>
     <section class="grid">
       <!-- Ames Battery & System Monitor -->
@@ -300,11 +264,11 @@
         <a href="https://apps.apple.com" class="btn" target="_blank" rel="noopener">View on Mac App Store</a>
       </article>
     </section>
-    </main>
 
-    <footer>
-      <p>
-        <a href="https://www.youtube.com/channel/UCqXf5IQBBTMhinctInZBVUw" target="_blank" rel="noopener">YouTube</a>
-        <a href="mailto:support@amezsoftware.com">Support</a>
+    <footer id="support">
+      <p>Need help or have feedback about an app?</p>
+      <p style="margin-top: 0.5rem;">
+        <a href="mailto:support@yourdomain.com">Contact Support</a>
+        <a href="#privacy">Privacy Policy</a>
       </p>
-
+      <p style="margin-top: 1rem; font-size: 0.8rem;">&copy; 2026 Amezsoftware. All rights reserved.</p>
